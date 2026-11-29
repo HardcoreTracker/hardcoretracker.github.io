@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 27, 2026",
+  "updated": "Nov 29, 2026",
   "priorDeaths": 0,
   "players": [
     {
@@ -550,8 +550,8 @@
     }
   ],
   "progress": {
-    "age": 7,
-    "quest": 44,
+    "age": 8,
+    "quest": 8,
     "totemFarm": false
   },
   "currentPunishment": {
